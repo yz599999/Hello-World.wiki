@@ -1,5 +1,5 @@
 This is a sidebar!
 * [[Installation]]
-  *[[Chapter 1]]
+  * [[Chapter 1]]
 
 * [link to repository]
